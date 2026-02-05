@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|c:\\users\\admin\\source\\repos\\azurepractice\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test\\data\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|solutionrelative:dockerwebapimongodemo_test\\data\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|c:\\users\\admin\\source\\repos\\azurepractice\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|solutionrelative:dockerwebapimongodemo_test\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|c:\\users\\admin\\source\\repos\\azurepractice\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|solutionrelative:dockerwebapimongodemo_test\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|c:\\users\\admin\\source\\repos\\azurepractice\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|solutionrelative:dockerwebapimongodemo_test\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|c:\\users\\admin\\source\\repos\\azurepractice\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|solutionrelative:dockerwebapimongodemo_test\\dockerwebapimongodemo_test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|c:\\users\\admin\\source\\repos\\azurepractice\\dockerwebapimongodemo_test\\dockerwebapimongodemo_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CEC561-198B-41A1-B3F3-43CB5292D23D}|DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj|solutionrelative:dockerwebapimongodemo_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DockerWebApiMongoDemo_Test",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj",
+              "RelativeDocumentMoniker": "DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj",
+              "RelativeToolTip": "DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T19:28:11.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-04T19:27:24.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\appsettings.json",
+              "RelativeDocumentMoniker": "DockerWebApiMongoDemo_Test\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\appsettings.json",
+              "RelativeToolTip": "DockerWebApiMongoDemo_Test\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T19:15:24.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Program.cs",
+              "RelativeDocumentMoniker": "DockerWebApiMongoDemo_Test\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Program.cs",
+              "RelativeToolTip": "DockerWebApiMongoDemo_Test\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:14:46.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "DockerWebApiMongoDemo_Test\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "DockerWebApiMongoDemo_Test\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:13:51.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "DockerWebApiMongoDemo_Test\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Entities\\Customer.cs",
+              "RelativeToolTip": "DockerWebApiMongoDemo_Test\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:12:56.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MongoDbService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Data\\MongoDbService.cs",
+              "RelativeDocumentMoniker": "DockerWebApiMongoDemo_Test\\Data\\MongoDbService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\AzurePractice\\DockerWebApiMongoDemo_Test\\DockerWebApiMongoDemo_Test\\Data\\MongoDbService.cs",
+              "RelativeToolTip": "DockerWebApiMongoDemo_Test\\Data\\MongoDbService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:12:03.326Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
